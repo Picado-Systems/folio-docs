@@ -1,0 +1,34 @@
+---
+title: Folio — Faturação Certificada AT. API-first.
+description: Motor fiscal português com API REST OpenAPI 3.1, ATCUD, Código QR, PDF fiscal, SAF-T (PT) 1.04_01, CIUS-PT UBL 2.1 e Webhooks HMAC — by Picado-Systems.
+template: splash
+hero:
+  tagline: Faturação conforme às normas da Autoridade Tributária em Portugal — desenhada para equipas de engenharia, SaaS e plataformas B2B.
+  actions:
+    - text: Começar em 5 minutos
+      link: /comecar/quickstart/
+      icon: right-arrow
+    - text: Explorar API v1 (Scalar)
+      link: /api/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Construído de raiz para conformidade fiscal em Portugal
+
+<CardGrid stagger>
+  <Card title="API REST v1 & OpenAPI 3.1" icon="rocket">
+    Emissão idempotente (`Idempotency-Key`), gestão de séries, download de PDF fiscal e XML **CIUS-PT / UBL 2.1**, exportação **SAF-T (PT)** e **Webhooks HMAC-SHA256**.
+  </Card>
+  <Card title="Conformidade AT Nativa" icon="approve-check">
+    Cadeia criptográfica **RSA-1024 + SHA-1** (Portaria n.º 363/2010), **ATCUD** e **Código QR A–S** (Portaria n.º 195/2020), imutabilidade transacional e validação **XSD 1.1** do SAF-T `1.04_01`.
+  </Card>
+  <Card title="Webservices AT & Resiliência" icon="setting">
+    Integração SOAP `WSE` (séries), `WFA` (faturas) e `WDT` (guias de transporte) com mTLS e WS-Security. A comunicação assíncrona nunca bloqueia uma venda.
+  </Card>
+  <Card title="Guias Técnicos AT Portugal" icon="open-book">
+    Artigos objetivos para engenheiros e CTOs sobre Certificação vs. SVAT, anatomia do QR Code, SAF-T `1.04_01`, anulações vs. notas de crédito e horizonte 2028.
+  </Card>
+</CardGrid>

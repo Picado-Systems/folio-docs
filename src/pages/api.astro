@@ -1,0 +1,72 @@
+---
+const title = 'Referência da API v1 — Folio Docs';
+---
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      .folio-api-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.65rem 1.25rem;
+        background: #0f172a;
+        color: #f8fafc;
+        border-bottom: 1px solid #1e293b;
+        font-size: 0.875rem;
+      }
+      .folio-api-bar a {
+        color: #34d399;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .folio-api-bar a:hover {
+        text-decoration: underline;
+      }
+      .folio-api-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      .folio-api-links {
+        display: inline-flex;
+        align-items: center;
+        gap: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="folio-api-bar">
+      <div class="folio-api-brand">
+        <span>Folio<span style="color:#10b981">.</span> API v1</span>
+        <span style="color:#94a3b8;font-weight:400;">OpenAPI 3.1 · by Picado-Systems</span>
+      </div>
+      <nav aria-label="Navegação da API" class="folio-api-links">
+        <a href="/comecar/quickstart/">Quickstart</a>
+        <a href="/openapi/v1.json" target="_blank" rel="noopener">Descarregar v1.json</a>
+        <a href="/">← Voltar à Documentação</a>
+      </nav>
+    </header>
+
+    <script
+      id="api-reference"
+      data-url="/openapi/v1.json"
+      data-configuration='{"theme":"default","layout":"modern","hideDownloadButton":false}'
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference@1.89.0"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "folio-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portal público de documentação técnica, guias AT Portugal e referência interativa da API Folio v1 — by Picado-Systems.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
+  }
+}

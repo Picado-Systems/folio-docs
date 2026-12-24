@@ -1,0 +1,12 @@
+:root {
+  --sl-color-accent-low: #064e3b;
+  --sl-color-accent: #059669;
+  --sl-color-accent-high: #a7f3d0;
+  --sl-font-mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d1fae5;
+  --sl-color-accent: #047857;
+  --sl-color-accent-high: #064e3b;
+}

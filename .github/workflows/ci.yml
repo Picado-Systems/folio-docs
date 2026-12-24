@@ -1,0 +1,37 @@
+name: CI (Folio Docs)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-docs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Astro Starlight Portal
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install dependencies (frozen lockfile)
+        run: npm ci
+
+      - name: Verify OpenAPI 3.1 JSON integrity
+        run: node -e "const s = JSON.parse(require('fs').readFileSync('public/openapi/v1.json', 'utf8')); if (!s.openapi || !s.paths) process.exit(1); console.log('OpenAPI OK:', s.openapi, Object.keys(s.paths).length, 'paths');"
+
+      - name: Build static site
+        run: npm run build
